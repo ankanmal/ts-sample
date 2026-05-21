@@ -6,6 +6,7 @@
 - req,res -> Request, Response from 
 - remove "type":"module" from package.json
 - the tsconfig.json file 
+```
 {
   "compilerOptions": {
     "rootDir": "./src",
@@ -28,3 +29,4 @@
   "exclude": ["node_modules", "dist"],
   
 }
+```
